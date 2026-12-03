@@ -12,7 +12,6 @@ tap "tvanreenen/tap"
 # FORMULAE (Command-line tools)
 # ============================================================================
 
-brew "azure-cli"
 brew "btop"
 brew "cloudflared"
 brew "felixkratz/formulae/sketchybar"
@@ -31,8 +30,9 @@ brew "oras"
 brew "rich-cli"
 brew "starship"
 brew "stow"
+brew "superfile"
 brew "terraform"
-brew "tvanreenen/tap/xkcdpass"
+brew "tvr-works/tap/xkcdpass"
 brew "uv"
 brew "wget"
 brew "worktrunk"
@@ -43,10 +43,12 @@ brew "zsh-syntax-highlighting"
 brew "zsh-vi-mode"
 
 # ============================================================================
-# CASKS (GUI Applications)
+# CASKS (Applications and vendor binaries)
 # ============================================================================
 
+cask "artcraft"
 cask "audio-hijack"
+cask "azure-cli"
 cask "chatgpt"
 cask "claude-code"
 cask "codex"
@@ -67,9 +69,8 @@ cask "obsidian"
 brew "oven-sh/bun/bun"
 cask "postman"
 cask "slack"
-cask "tvanreenen/tap/frame"
-cask "tvanreenen/tap/key"
-cask "whatsapp"
+cask "tvr-works/tap/frame"
+cask "tvr-works/tap/key"
 cask "visual-studio-code"
 cask "yubico-authenticator"
 brew "pnpm"
